@@ -1,0 +1,11 @@
+# Données (non versionnées)
+data/
+*.h5
+
+# Sorties
+results/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
